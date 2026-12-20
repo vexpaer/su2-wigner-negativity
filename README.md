@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24563264.svg)](https://doi.org/10.5281/zenodo.24563264)
 [![Project Page](https://img.shields.io/badge/Project%20Page-GitHub%20Pages-0b4f6c)](https://vexpaer.github.io/su2-wigner-negativity/)
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%7C%200%20sorry-2e7d32)](lean/SU2WignerNegativity.lean)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 Proof, independent computational verification, and a **Lean 4** formalization of the following implication for every self-dual Stratonovich–Weyl system:
 
@@ -37,7 +37,7 @@ This settles the open conjecture of Davis, Kumari, Mann, and Ghose (2021) / Davi
 | `docs/` | Interactive GitHub Pages project site with 3D spherical Wigner & $\pi$-rotation explorer |
 | `verify_theorem.py` | Independent pure-Python / exact-Racah numerical verification script |
 | `.zenodo.json` / `CITATION.cff` | Zenodo archival metadata (`DOI: 10.5281/zenodo.24563264`) and citation metadata |
-| `LICENSE` | MIT License |
+| `LICENSE` | MITNC-1.0 License |
 | `lean/SU2WignerNegativity.lean` | Root Lean 4 module importing the full formalization |
 | `lean/SU2WignerNegativity/SpinRep.lean` | Explicit unitary spin-$N/2$ representation `spinRep`, group/unitarity laws, and half-integer orthogonality (`pi_ortho_odd`) |
 | `lean/SU2WignerNegativity/SphericalHarmonicZero.lean` | Lemma 2 (`spherical_harmonic_has_zero`) via 1D calculus, Schwarz symmetry, and Fubini on $S^2$ |
